@@ -1,0 +1,6 @@
+ignore/
+*.pyc
+__pycache__/
+.pytest_cache
+agent/__pycache__/
+tests/__pycache__/
